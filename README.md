@@ -409,10 +409,8 @@ The IT Glue MCP server requires an IT Glue Enterprise plan.
 | **get_flexible_asset_field** | Read | Retrieve a flexible asset field by ID. |
 
 > [!NOTE]
-> Documents, locations, flexible assets, and flexible asset types can be searched by names only. To search documents by context, including document body content and related items, enable Kaseya Assist and AI Search in your IT Glue account. Navigate to **Admin > AI**, turn on **Enable Kaseya Assist**, and verify that **AI Search** is also enabled.
-
-> [!IMPORTANT]
-> At this time, connecting or disconnecting from the MCP server is not recorded in IT Glue's Activity Logs. However, documents created or updated through the MCP server are tracked in the Activity Logs.
+> - Documents, locations, flexible assets, and flexible asset types can be searched by names only. To search documents by context, including document body content and related items, enable Kaseya Assist and AI Search in your IT Glue account. Navigate to **Admin > AI**, turn on **Enable Kaseya Assist**, and verify that **AI Search** is also enabled.
+> - IT Glue now records MCP activity in the Activity Logs. Each entry identifies the user and labels the action, such as "Document created by MCP" or "Location viewed by MCP".
 
 ## Skills
 
