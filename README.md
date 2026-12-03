@@ -80,7 +80,8 @@ Have a question? See the [Frequently asked questions](FREQUENTLY-ASKED-QUESTIONS
 
 Before you begin, make sure you have:
 
-- An account with administrator access for each Kaseya product you want to connect: Datto RMM, Autotask, or IT Glue. For IT Glue, you can connect by signing in with your own IT Glue account; no API key or administrator access is needed. IT Glue also requires an Enterprise plan.
+- For Autotask and Datto RMM: an account with administrator access and API credentials generated for each product you want to connect.
+- For IT Glue: Kaseya recommends OAuth 2.1 sign in, which needs no administrator access and no API credentials. If you use the API key method instead, you need an IT Glue account with administrator access and an API key. IT Glue also requires an Enterprise plan, whichever method you use.
 - Claude Desktop.
 
 If you connect IT Glue, you also need:
@@ -95,7 +96,7 @@ If you connect IT Glue, you also need:
 
 ### Step 1: Generate credentials
 
-Before connecting to MCP servers, generate application programming interface (API) credentials for each platform. **Have all values on hand before proceeding to Step 2.**
+Before connecting to MCP servers, generate application programming interface (API) credentials for Autotask and Datto RMM. IT Glue needs no API credentials when you sign in with OAuth 2.1; if you use the IT Glue API key method instead, generate an API key as well. **Have all values on hand before proceeding to Step 2.**
 
 > [!CAUTION]
 > When you **sign in to the IT Glue MCP server with your IT Glue account**, Claude works as you and follows your role and organization restrictions in IT Glue. An IT Glue API key, which is still available but not preferred, grants access to **all the information available in the API.**
@@ -392,7 +393,7 @@ The IT Glue MCP server requires an IT Glue Enterprise plan.
 | **list_configurations** | Read | List configurations, filterable by ID, name, serial number, MAC address, asset tag, archived state, and PSA/RMM IDs, with sorting and includes. |
 | **get_configuration** | Read | Retrieve full details of a configuration by ID, with optional sideloaded relationships. |
 | **list_documents** | Read | List document metadata (no content) in an organization, optionally filtered by folder. |
-| **search_documents** (experimental) | Read | Search document names or content in one organization across all folders. Returns best matches first. |
+| **search_documents** (experimental) | Read | Search document names or content in one organization across all folders. Returns best matches first. To search content, turn on AI Search; see the note below for details. |
 | **get_document** | Read | Retrieve a complete document by ID, including metadata and all sections. |
 | **list_document_folders** | Read | List an organization's document folders: all, root-level only, or the direct children of a folder. |
 | **create_document** | Write | Create a document in an organization, optionally with sections. It is created unpublished, and this tool cannot publish it. |
