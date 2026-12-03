@@ -40,9 +40,9 @@ This repo is for:
 | Channel | Details |
 | --- | --- |
 | Discord | For access, use the [Discord access form](https://forms.cloud.microsoft/r/gTPQAcDTeN). Do not post customer data, credentials or security issues in these channels. |
-| Security issues | Report privately as described in [SECURITY.md](GOVERNANCE/SECURITY.md). Never post security issues in Discord, Teams or GitHub issues. |
+| Security issues | Report privately as described in [SECURITY.md](GOVERNANCE/SECURITY.md). Never post security issues in Discord or GitHub issues. |
 | Office Hours | See Discord for the current office-hours schedule. |
-| Community Calls | Bi-weekly. See Discord for the schedule. |
+| Community Calls | Every two weeks. See Discord for the schedule. |
 
 ---
 
