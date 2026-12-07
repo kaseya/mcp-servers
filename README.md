@@ -4,7 +4,7 @@
 
 ## Overview
 
-This repo provides Kaseya MCP servers that can be used to connect any AI tool of choice to the Kaseya Platform. Our MCP servers have been officially certified for Claude Desktop and Claude code so far.
+This repo provides Kaseya MCP servers that can be used to connect any AI tool of choice to the Kaseya Platform. Our MCP servers have been officially certified for Claude Desktop and Claude Code so far.
 
 Kaseya MCPs serve as a connector between AI tools and Kaseya products, such as Datto RMM, Autotask PSA, and IT Glue, facilitating access to supported functionality through their APIs. MCPs include Kaseya-built skills and help automate common MSP and internal IT workflows, so you don't have to build and maintain everything yourself.
 
@@ -82,12 +82,14 @@ Before you begin, make sure you have:
 
 - For Autotask and Datto RMM: an account with administrator access and API credentials generated for each product you want to connect.
 - For IT Glue: Kaseya recommends OAuth 2.1 sign in, which needs no administrator access and no API credentials. If you use the API key method instead, you need an IT Glue account with administrator access and an API key. IT Glue also requires an Enterprise plan, whichever method you use.
-- Claude Desktop.
+- Claude Desktop, Claude Code, or another AI tool.
+
+> [!NOTE]
+> Our MCP servers have been officially certified for Claude Desktop and Claude Code so far.
 
 If you connect IT Glue, you also need:
 
 - An active IT Glue account on an Enterprise plan. The IT Glue MCP server and OAuth 2.1 sign in are not available on the Basic or Premium plans.
-- A supported AI tool: Claude Desktop or Claude Code (CLI).
 - Optional: The Autotask MCP server, to use ticket details in the IT Glue document skills.
 
 ### Setup: Connecting to MCP servers and skills
@@ -170,12 +172,12 @@ This is the preferred way to connect IT Glue. Use it instead of the IT Glue setu
    Installing these files means you agree to the [Kaseya MCP Servers Pre-Release Terms](GOVERNANCE/MCP-PRERELEASE-TERMS.md). Check each download against the SHA256SUMS file in its folder.
 2. In Claude, open **Settings** and select **Customize** in the left sidebar.
 3. At the top of the panel, click the **Connectors** tab.
-4. Click the black **Add** button in the upper-right corner and select **Add custom connector**. Enter a name such as _IT Glue_ and your region's endpoint as the URL, and then click **Add**.
+4. Click **Add** in the upper-right corner and select **Add custom connector**. Enter a name such as _IT Glue_ and your region's endpoint as the URL, and then click **Add**.
 5. Click **Connect**. Your browser opens the IT Glue sign in page.
-6. Sign in to IT Glue. You will need to select your location, then log in with username, password, and MFA. You will then be prompted to authorize the connection.
+6. Sign in to IT Glue: select your location, then log in with your username, password, and MFA. When prompted, authorize the connection.
 7. Upload the skills ZIP file for IT Glue:
    1. In **Settings > Customize**, click the **Plugins** tab.
-   2. Click the black **Add** button in the upper-right corner.
+   2. Click **Add** in the upper-right corner.
    3. Select **Upload plugin**.
    4. Drag in, or browse to, the ZIP file you downloaded earlier.
 
@@ -208,12 +210,12 @@ _Continue on to Option 2 for Autotask and DRMM. The procedure above is only avai
 
 4. Switch the extension's toggle from **Disabled** to **Enabled**, or turn it off and on if it was already enabled.
 
-   _Optional: review the server's configuration._ Click **Configure** on the extension to see how the MCP server was set up, and then close the pop-up. To view the server's settings and tool permissions at any time, select **Customize** in the left sidebar and open the **Connectors** tab. Your server is listed there; click it to return to the Configure screen.
+   _Optional: review the server's configuration._ Click **Configure** on the extension to see how the MCP server was set up, and then close the pop-up. To view the server's settings and tool permissions at any time, select **Customize** in the left sidebar and open the **Connectors** tab. Your server is listed there; click it to return to the Configure page.
 
 5. Repeat steps 2 through 4 for each product you want to connect.
 6. Upload the skills ZIP file for each product you connected:
    1. In **Settings > Customize**, click the **Plugins** tab.
-   2. Click the black **Add** button in the upper-right corner.
+   2. Click **Add** in the upper-right corner.
    3. Select **Upload plugin**.
    4. Drag in, or browse to, the ZIP file you downloaded earlier.
    5. Repeat these steps for each product.
