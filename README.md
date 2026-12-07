@@ -168,15 +168,16 @@ This is the preferred way to connect IT Glue. Use it instead of the IT Glue setu
 
 1. Download the IT Glue skills ZIP file, called itglue-plugin-0.2.0.zip, from the [IT Glue folder](ITGLUE).
    Installing these files means you agree to the [Kaseya MCP Servers Pre-Release Terms](GOVERNANCE/MCP-PRERELEASE-TERMS.md). Check each download against the SHA256SUMS file in its folder.
-1. Open Claude settings and select **Connectors**.
-3. Click **Add custom connector**, enter a name such as _IT Glue_ and your region's endpoint, and then click **Add**.
-4. Click **Connect**. Your browser opens the IT Glue sign in page.
-5. Sign in to IT Glue. You will need to select your location, then login with username, password, and MFA. You will then be prompted to authorize the connection.
-6. Upload the skills ZIP file for IT Glue:
-   1. In Claude, click **Plugins** in the left sidebar.
-   2. Click the **Plus** icon in the upper-right corner.
-   3. Click **Upload File**, and then select the ZIP file you downloaded earlier.
-   4. Click **Upload**.
+2. In Claude, open **Settings** and select **Customize** in the left sidebar.
+3. At the top of the panel, click the **Connectors** tab.
+4. Click the black **Add** button in the upper-right corner and select **Add custom connector**. Enter a name such as _IT Glue_ and your region's endpoint as the URL, and then click **Add**.
+5. Click **Connect**. Your browser opens the IT Glue sign in page.
+6. Sign in to IT Glue. You will need to select your location, then log in with username, password, and MFA. You will then be prompted to authorize the connection.
+7. Upload the skills ZIP file for IT Glue:
+   1. In **Settings > Customize**, click the **Plugins** tab.
+   2. Click the black **Add** button in the upper-right corner.
+   3. Select **Upload plugin**.
+   4. Drag in, or browse to, the ZIP file you downloaded earlier.
 
 _Having trouble signing in? See the [IT Glue FAQs](FREQUENTLY-ASKED-QUESTIONS.md#it-glue-faqs)._
 
@@ -193,22 +194,28 @@ _Continue on to Option 2 for Autotask and DRMM. The procedure above is only avai
    | Datto RMM | datto-rmm-0.1.0.mcpb, Datto-RMM-plugin-0.1.0.zip | [Datto RMM folder](RMM) |
    | IT Glue | itglue-0.1.3.mcpb, itglue-plugin-0.2.0.zip | [IT Glue folder](ITGLUE) |
 
-2. Open Claude settings and navigate to **Extensions** in the left sidebar. Drag the MCPB file into Claude Desktop.
+2. Install the extension:
+   1. In Claude, open **Settings** and select **Desktop app** in the left sidebar.
+   2. Scroll to **Extensions** at the bottom and click **Manage**.
+   3. Drag the MCPB file into the Extensions window.
 
-   If you can't drag the file, click **Advanced Settings**, click **Install Extension**, and then select the file in the window that opens.
+      If you can't drag the file, click **Advanced settings**, click **Install extension**, select the MCPB file in the file explorer that opens, and then click **Install**.
 
 3. Enter the credentials you generated in [Step 1](#step-1-generate-credentials) when prompted, and then click **Save**.
 
   > [!NOTE]
   > Claude Desktop shows extension settings and secrets values in its developer window once configured. Details [here](https://github.com/modelcontextprotocol/mcpb/issues/244).
 
-4. Enable the extension, or turn it off and on if it was already on.
+4. Switch the extension's toggle from **Disabled** to **Enabled**, or turn it off and on if it was already enabled.
+
+   _Optional: review the server's configuration._ Click **Configure** on the extension to see how the MCP server was set up, and then close the pop-up. To view the server's settings and tool permissions at any time, select **Customize** in the left sidebar and open the **Connectors** tab. Your server is listed there; click it to return to the Configure screen.
+
 5. Repeat steps 2 through 4 for each product you want to connect.
 6. Upload the skills ZIP file for each product you connected:
-   1. In Claude, click **Plugins** in the left sidebar.
-   2. Click the **Plus** icon in the upper-right corner.
-   3. Click **Upload File**, and then select the ZIP file you downloaded earlier.
-   4. Click **Upload**.
+   1. In **Settings > Customize**, click the **Plugins** tab.
+   2. Click the black **Add** button in the upper-right corner.
+   3. Select **Upload plugin**.
+   4. Drag in, or browse to, the ZIP file you downloaded earlier.
    5. Repeat these steps for each product.
 
 _Having trouble connecting? See the [General FAQs](FREQUENTLY-ASKED-QUESTIONS.md#general-faqs), [Autotask FAQs](FREQUENTLY-ASKED-QUESTIONS.md#autotask-faqs), [Datto RMM FAQs](FREQUENTLY-ASKED-QUESTIONS.md#datto-rmm-faqs), or [IT Glue FAQs](FREQUENTLY-ASKED-QUESTIONS.md#it-glue-faqs)._
