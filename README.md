@@ -4,7 +4,7 @@
 
 ## Overview
 
-This repo provides Kaseya MCP servers that can be used to connect any AI tool of choice to the Kaseya Platform. Our MCP servers have been officially certified for Claude Desktop and Claude code so far.
+This repo provides Kaseya MCP servers that can be used to connect any AI tool of choice to the Kaseya Platform. Our MCP servers have been officially certified for Claude Desktop and Claude Code so far.
 
 Kaseya MCPs serve as a connector between AI tools and Kaseya products, such as Datto RMM, Autotask PSA, and IT Glue, facilitating access to supported functionality through their APIs. MCPs include Kaseya-built skills and help automate common MSP and internal IT workflows, so you don't have to build and maintain everything yourself.
 
@@ -82,12 +82,14 @@ Before you begin, make sure you have:
 
 - For Autotask and Datto RMM: an account with administrator access and API credentials generated for each product you want to connect.
 - For IT Glue: Kaseya recommends OAuth 2.1 sign in, which needs no administrator access and no API credentials. If you use the API key method instead, you need an IT Glue account with administrator access and an API key. IT Glue also requires an Enterprise plan, whichever method you use.
-- Claude Desktop.
+- Claude Desktop, Claude Code, or another AI tool.
+
+> [!NOTE]
+> Our MCP servers have been officially certified for Claude Desktop and Claude Code so far.
 
 If you connect IT Glue, you also need:
 
 - An active IT Glue account on an Enterprise plan. The IT Glue MCP server and OAuth 2.1 sign in are not available on the Basic or Premium plans.
-- A supported AI tool: Claude Desktop or Claude Code (CLI).
 - Optional: The Autotask MCP server, to use ticket details in the IT Glue document skills.
 
 ### Setup: Connecting to MCP servers and skills
