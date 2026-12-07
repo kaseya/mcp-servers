@@ -210,12 +210,12 @@ _Continue on to Option 2 for Autotask and DRMM. The procedure above is only avai
 
 4. Switch the extension's toggle from **Disabled** to **Enabled**, or turn it off and on if it was already enabled.
 
-   _Optional: review the server's configuration._ Click **Configure** on the extension to see how the MCP server was set up, and then close the pop-up. To view the server's settings and tool permissions at any time, select **Customize** in the left sidebar and open the **Connectors** tab. Your server is listed there; click it to return to the Configure screen.
+   _Optional: review the server's configuration._ Click **Configure** on the extension to see how the MCP server was set up, and then close the pop-up. To view the server's settings and tool permissions at any time, select **Customize** in the left sidebar and open the **Connectors** tab. Your server is listed there; click it to return to the Configure page.
 
 5. Repeat steps 2 through 4 for each product you want to connect.
 6. Upload the skills ZIP file for each product you connected:
    1. In **Settings > Customize**, click the **Plugins** tab.
-   2. Click the black **Add** button in the upper-right corner.
+   2. Click **Add** in the upper-right corner.
    3. Select **Upload plugin**.
    4. Drag in, or browse to, the ZIP file you downloaded earlier.
    5. Repeat these steps for each product.
