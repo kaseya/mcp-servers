@@ -172,12 +172,12 @@ This is the preferred way to connect IT Glue. Use it instead of the IT Glue setu
    Installing these files means you agree to the [Kaseya MCP Servers Pre-Release Terms](GOVERNANCE/MCP-PRERELEASE-TERMS.md). Check each download against the SHA256SUMS file in its folder.
 2. In Claude, open **Settings** and select **Customize** in the left sidebar.
 3. At the top of the panel, click the **Connectors** tab.
-4. Click the black **Add** button in the upper-right corner and select **Add custom connector**. Enter a name such as _IT Glue_ and your region's endpoint as the URL, and then click **Add**.
+4. Click **Add** in the upper-right corner and select **Add custom connector**. Enter a name such as _IT Glue_ and your region's endpoint as the URL, and then click **Add**.
 5. Click **Connect**. Your browser opens the IT Glue sign in page.
-6. Sign in to IT Glue. You will need to select your location, then log in with username, password, and MFA. You will then be prompted to authorize the connection.
+6. Sign in to IT Glue: select your location, then log in with your username, password, and MFA. When prompted, authorize the connection.
 7. Upload the skills ZIP file for IT Glue:
    1. In **Settings > Customize**, click the **Plugins** tab.
-   2. Click the black **Add** button in the upper-right corner.
+   2. Click **Add** in the upper-right corner.
    3. Select **Upload plugin**.
    4. Drag in, or browse to, the ZIP file you downloaded earlier.
 
