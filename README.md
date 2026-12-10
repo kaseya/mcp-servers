@@ -4,7 +4,7 @@
 
 ## Overview
 
-This repo provides Kaseya MCP servers that can be used to connect any AI tool of choice to the Kaseya Platform. Our MCP servers have been officially certified for Claude Desktop and Claude Code so far.
+This repo provides Kaseya MCP servers that can be used to connect **any AI tool of choice to the Kaseya Platform**. Our MCP servers have been **officially certified for Claude Desktop and Claude Code so far.** _You are welcome to try and connect to our servers using alternative AI tools, but Kaseya cannot assist with any troubleshooting._
 
 Kaseya MCPs serve as a connector between AI tools and Kaseya products, such as Datto RMM, Autotask PSA, and IT Glue, facilitating access to supported functionality through their APIs. MCPs include Kaseya-built skills and help automate common MSP and internal IT workflows, so you don't have to build and maintain everything yourself.
 
