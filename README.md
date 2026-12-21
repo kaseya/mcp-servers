@@ -142,7 +142,7 @@ Before connecting to MCP servers, generate application programming interface (AP
 
 ### Step 2: Connect to MCP servers and install skills in Claude Desktop
 
-**Claude Desktop**
+### **Claude Desktop**
 
 Choose where you use Claude, and then follow the matching option for each product you want to connect.
 
@@ -222,7 +222,37 @@ _Continue on to Option 2 for Autotask and DRMM. The procedure above is only avai
 
 _Having trouble connecting? See the [General FAQs](FREQUENTLY-ASKED-QUESTIONS.md#general-faqs), [Autotask FAQs](FREQUENTLY-ASKED-QUESTIONS.md#autotask-faqs), [Datto RMM FAQs](FREQUENTLY-ASKED-QUESTIONS.md#datto-rmm-faqs), or [IT Glue FAQs](FREQUENTLY-ASKED-QUESTIONS.md#it-glue-faqs)._
 
-**Claude Code (CLI)**
+**Autotask on Linux (Claude Desktop, community-contributed)**
+
+The Autotask MCPB bundle lists only Windows and macOS in its compatibility settings, so Claude Desktop on Linux won't let you install it. The Datto RMM and IT Glue bundles don't have this restriction. A community member tested the steps below on Ubuntu 26.04 and found that adding Linux to the bundle's compatibility list is enough, with no issues seen so far.
+
+> [!NOTE]
+> This is a community-contributed workaround, not an officially supported configuration. You are modifying the MCPB file locally, so the repacked file will not match the checksum in `SHA256SUMS`. Verify the original download against `SHA256SUMS` **before** you modify it. The [Pre-Release Terms](GOVERNANCE/MCP-PRERELEASE-TERMS.md) still apply.
+
+_Prerequisites:_ `unzip`, `zip`, and `jq` installed, and the original `autotask-0.4.1.mcpb` downloaded from the [Autotask folder](AUTOTASK). Generate your Autotask credentials and MCP endpoint first (see [Step 1](GENERATING-API-KEYS.md#autotask)).
+
+1. Create a working folder and unpack the bundle:
+   ```bash
+   mkdir autotask-mcpb
+   cp autotask-0.4.1.mcpb autotask-mcpb/
+   cd autotask-mcpb
+   unzip autotask-0.4.1.mcpb
+   ```
+2. Add Linux to the platform list in `manifest.json`:
+   ```bash
+   jq '.compatibility.platforms = ((.compatibility.platforms // []) + ["linux"] | unique)' manifest.json > m.json && mv m.json manifest.json
+   ```
+3. Repack the bundle with `manifest.json` at the root of the zip, leaving out the `.mcpb` files:
+   ```bash
+   zip -r autotask-0.4.1-linux.mcpb . -x '*.mcpb'
+   ```
+4. In Claude Desktop, go to **Settings > Extensions**, and drag in `autotask-0.4.1-linux.mcpb`. If you can't drag the file, click **Advanced Settings**, click **Install Extension**, and select the file.
+5. Enter your Autotask username, secret, and MCP endpoint (for example `https://mcp3.autotask.net/mcp`) when prompted, and then click **Save**.
+6. Enable the extension, or turn it off and on if it was already on. Open **Configure** to confirm you can see the Autotask read and write tools.
+7. Upload `autotask-plugin-0.1.0.zip` under **Plugins** to install the Autotask skills.
+
+
+### **Claude Code (CLI)**
 
 **Datto RMM**
 
